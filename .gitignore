@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+working_with_text_data/bytepair-enc/gpt2
+model*.pth
+*.png
+
+gpt2-weights/
+
+*.parquet
+
+.chainlit/
